@@ -1,0 +1,8 @@
+{
+  "drivers": [
+    {
+      "driver_id": "DRV-101",
+      "reference_voice": "voices/output.wav"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+transformers
+sentencepiece
+langchain
+langchain-community
+langchain-ollama
+pandas
+loguru
+python-dotenv
+librosa
+numpy
+soundfile

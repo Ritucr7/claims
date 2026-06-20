@@ -1,0 +1,139 @@
+{
+  "shipments": [
+    {
+      "picklist_id": "PL-1001",
+      "seal_no": "SEAL-7788",
+      "items": [
+        {
+          "sku": "EWX-200",
+          "qty_shipped": 100,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-10T12:00:00Z",
+          "last_validation": {
+            "shortage": {
+              "expected_qty": 100,
+              "received_qty": 95,
+              "delta": -5,
+              "status": "SHORTAGE"
+            },
+            "condition_check": {
+              "shipment_condition": "Good",
+              "delivery_condition": "Damaged",
+              "status": "MISMATCH"
+            },
+            "consistency_score": 60,
+            "validation_summary": "Shortage of 5 units and condition mismatch between shipment and delivery.",
+            "validated_at": "2026-06-20T12:26:46.926771+00:00"
+          },
+          "photo_validation": {
+            "photo_time_check": {
+              "shipment_delivery_time": "2026-02-10T12:00:00Z",
+              "photo_time": "2026-02-10T11:40:00Z",
+              "time_delta_minutes": 20,
+              "status": "INCONSISTENT"
+            },
+            "evidence_summary": "The photo was taken 20 minutes before the shipment delivery time. The device used was an Android Pixel 7 and the GPS coordinates were 12.9716,77.5946. Damage detections include a crushed corner and a box tear.",
+            "validated_at": "2026-06-20T12:28:24.375869+00:00"
+          }
+        },
+        {
+          "sku": "CAB-USB-C",
+          "qty_shipped": 250,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-10T12:05:00Z"
+        }
+      ]
+    },
+    {
+      "picklist_id": "PL-1002",
+      "seal_no": "SEAL-9911",
+      "items": [
+        {
+          "sku": "BAT-9000",
+          "qty_shipped": 60,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-11T09:15:00Z"
+        },
+        {
+          "sku": "SCR-450",
+          "qty_shipped": 500,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-11T09:20:00Z"
+        }
+      ]
+    },
+    {
+      "picklist_id": "PL-1003",
+      "seal_no": "SEAL-5522",
+      "items": [
+        {
+          "sku": "MON-24HD",
+          "qty_shipped": 40,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-12T14:30:00Z"
+        },
+        {
+          "sku": "KEY-MECH",
+          "qty_shipped": 120,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-12T14:35:00Z"
+        }
+      ]
+    },
+    {
+      "picklist_id": "PL-1004",
+      "seal_no": "SEAL-8833",
+      "items": [
+        {
+          "sku": "MSE-WL",
+          "qty_shipped": 200,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-13T08:10:00Z"
+        },
+        {
+          "sku": "HDD-1TB",
+          "qty_shipped": 75,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-13T08:15:00Z"
+        }
+      ]
+    },
+    {
+      "picklist_id": "PL-1005",
+      "seal_no": "SEAL-4400",
+      "items": [
+        {
+          "sku": "RAM-16GB",
+          "qty_shipped": 150,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-14T16:00:00Z"
+        },
+        {
+          "sku": "SSD-512",
+          "qty_shipped": 95,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-14T16:05:00Z"
+        }
+      ]
+    },
+    {
+      "picklist_id": "PL-1006",
+      "seal_no": "SEAL-2233",
+      "items": [
+        {
+          "sku": "PRN-LASER",
+          "qty_shipped": 30,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-15T11:45:00Z"
+        },
+        {
+          "sku": "INK-XL",
+          "qty_shipped": 400,
+          "condition": "Good",
+          "delivery_timestamp": "2026-02-15T11:50:00Z"
+        }
+      ]
+    }
+  ],
+  "deliveries": []
+}
